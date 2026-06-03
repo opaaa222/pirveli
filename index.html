@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Aura Precision - High-End Premium Glassmorphic Banking Interface for Wealth Management.">
+  <title>Aura Precision | Institutional Wealth Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Left Sidebar Navigation -->
+  <aside class="sidebar" id="app-sidebar">
+    <div class="brand-container">
+      <div class="brand-logo">A</div>
+      <div class="brand-name">Aura Precision</div>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li class="nav-item active" id="nav-overview">
+          <a href="#overview" id="link-overview">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+            </svg>
+            Overview
+          </a>
+        </li>
+        <li class="nav-item" id="nav-analytics">
+          <a href="#analytics" id="link-analytics">
+            <svg viewBox="0 0 24 24">
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+            </svg>
+            Analytics
+          </a>
+        </li>
+        <li class="nav-item" id="nav-cards">
+          <a href="#cards" id="link-cards">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+            </svg>
+            Cards
+          </a>
+        </li>
+        <li class="nav-item" id="nav-ledger">
+          <a href="#ledger" id="link-ledger">
+            <svg viewBox="0 0 24 24">
+              <line x1="8" y1="6" x2="21" y2="6" />
+              <line x1="8" y1="12" x2="21" y2="12" />
+              <line x1="8" y1="18" x2="21" y2="18" />
+              <line x1="3" y1="6" x2="3.01" y2="6" />
+              <line x1="3" y1="12" x2="3.01" y2="12" />
+              <line x1="3" y1="18" x2="3.01" y2="18" />
+            </svg>
+            Ledger
+          </a>
+        </li>
+        <li class="nav-item" id="nav-advisory">
+          <a href="#advisory" id="link-advisory">
+            <svg viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            Advisory
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile-widget" id="user-profile-trigger">
+        <div class="avatar" id="user-avatar-lbl">AB</div>
+        <div class="user-details">
+          <span class="user-name" id="user-name-lbl">Alexander Black</span>
+          <span class="user-badge" id="user-tier-lbl">
+            <svg style="width: 10px; height: 10px; fill: currentColor;" viewBox="0 0 24 24">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            Elite Private
+          </span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Layout -->
+  <div class="main-layout">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <button class="menu-toggle" id="sidebar-toggle-btn" aria-label="Toggle Sidebar Menu">
+          <svg viewBox="0 0 24 24">
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <div class="search-bar">
+          <svg style="width: 18px; height: 18px; stroke: var(--outline); fill: none; stroke-width: 2;"
+            viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" class="search-input" id="global-search-input"
+            placeholder="Search accounts, statements, or support...">
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="premium-pill" id="advisory-shortcut-btn">
+          <svg style="width: 14px; height: 14px; fill: currentColor;" viewBox="0 0 24 24">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          Premium Advisory Active
+        </div>
+
+        <button class="icon-button" id="notification-bell-btn" aria-label="View Notifications">
+          <svg viewBox="0 0 24 24">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+          <span class="badge-dot" id="notification-alert-badge"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Views Container -->
+    <main class="content-container" id="main-content-viewport">
+
+      <!-- ================= VIEW 1: OVERVIEW ================= -->
+      <section class="app-view active" id="view-overview">
+        <!-- Account Status Row -->
+        <div class="stat-cards-grid">
+          <!-- Total Assets -->
+          <div class="glass-card" id="card-total-assets">
+            <div class="card-header">
+              <span class="card-title">Liquid Assets</span>
+              <svg style="width: 20px; height: 20px; stroke: var(--primary); fill: none; stroke-width: 1.5;"
+                viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <line x1="12" y1="4" x2="12" y2="20" />
+              </svg>
+            </div>
+            <div class="card-value">
+              <h2 class="display-lg mono-tech" id="total-assets-value">$1,248,590.20</h2>
+            </div>
+            <span class="card-trend trend-up">
+              <svg style="width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2;"
+                viewBox="0 0 24 24">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                <polyline points="17 6 23 6 23 12" />
+              </svg>
+              +4.8% this month
+            </span>
+          </div>
+
+          <!-- Active Credit Limit -->
+          <div class="glass-card" id="card-credit-limit">
+            <div class="card-header">
+              <span class="card-title">Available Credit</span>
+              <svg style="width: 20px; height: 20px; stroke: var(--secondary); fill: none; stroke-width: 1.5;"
+                viewBox="0 0 24 24">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <line x1="2" y1="10" x2="22" y2="10" />
+              </svg>
+            </div>
+            <div class="card-value">
+              <h2 class="display-lg mono-tech" id="credit-limit-value">$75,000.00</h2>
+            </div>
+            <span class="card-trend trend-neutral">
+              <svg style="width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2;"
+                viewBox="0 0 24 24">
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              Unlimited Elite Terms
+            </span>
+          </div>
+
+          <!-- Managed Portfolio -->
+          <div class="glass-card advisory-alert-card" id="card-managed-portfolio">
+            <div class="card-header">
+              <span class="card-title" style="color: var(--tertiary);">Managed Portfolio</span>
+              <svg style="width: 20px; height: 20px; stroke: var(--tertiary); fill: none; stroke-width: 1.5;"
+                viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <div class="card-value">
+              <h2 class="display-lg mono-tech" style="color: var(--tertiary);" id="portfolio-value">$3,489,120.55</h2>
+            </div>
+            <span class="card-trend trend-up gold-accent">
+              <svg style="width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2;"
+                viewBox="0 0 24 24">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                <polyline points="17 6 23 6 23 12" />
+              </svg>
+              +12.4% YTD Growth
+            </span>
+          </div>
+        </div>
+
+        <!-- Middle Section: Analytics Preview + Quick Transfer -->
+        <div class="dashboard-row-2">
+          <div class="glass-card" id="card-analytics-preview">
+            <div class="card-header">
+              <div>
+                <span class="label-caps">Performance Matrix</span>
+                <h3 class="title-md">Wealth Allocation Curve</h3>
+              </div>
+              <div class="chart-legend" style="display: flex; gap: var(--space-md);">
+                <span style="display: flex; align-items: center; gap: 6px; font-size: 12px;">
+                  <span style="width: 8px; height: 8px; background-color: var(--secondary); border-radius: 50%;"></span>
+                  Growth
+                </span>
+                <span style="display: flex; align-items: center; gap: 6px; font-size: 12px;">
+                  <span style="width: 8px; height: 8px; background-color: var(--primary); border-radius: 50%;"></span>
+                  Balance
+                </span>
+              </div>
+            </div>
+            <div class="chart-container" id="overview-chart-box">
+              <svg class="chart-svg" id="overview-chart-canvas" viewBox="0 0 700 240">
+                <!-- Grid Lines -->
+                <line x1="0" y1="40" x2="700" y2="40" stroke="rgba(255,255,255,0.04)" stroke-dasharray="4" />
+                <line x1="0" y1="100" x2="700" y2="100" stroke="rgba(255,255,255,0.04)" stroke-dasharray="4" />
+                <line x1="0" y1="160" x2="700" y2="160" stroke="rgba(255,255,255,0.04)" stroke-dasharray="4" />
+                <line x1="0" y1="220" x2="700" y2="220" stroke="rgba(255,255,255,0.04)" />
+
+                <!-- Dynamic Lines populated by JS -->
+                <path id="chart-growth-line" d="" fill="none" stroke="var(--secondary)" stroke-width="3"
+                  stroke-linecap="round" />
+                <path id="chart-balance-line" d="" fill="none" stroke="var(--primary)" stroke-width="2"
+                  stroke-dasharray="3" stroke-linecap="round" />
+              </svg>
+              <div class="chart-tooltip" id="chart-tooltip-bubble"></div>
+            </div>
+          </div>
+
+          <div class="glass-card" id="card-quick-transfer">
+            <div class="card-header">
+              <div>
+                <span class="label-caps">Instant Rails</span>
+                <h3 class="title-md">Wealth Transfer</h3>
+              </div>
+            </div>
+
+            <form id="quick-transfer-form"
+              style="display: flex; flex-direction: column; gap: var(--space-md); margin-top: var(--space-md);"
+              onsubmit="return false;">
+              <!-- Simulated CSRF Input for compliance -->
+              <input type="hidden" name="csrf_token" id="csrf-token-field" value="ephemeral-token-hash-9012">
+
+              <div class="form-group">
+                <label for="transfer-recipient" class="input-label">Select Recipient Profile</label>
+                <select class="input-field" id="transfer-recipient" required>
+                  <option value="" disabled selected>Select counterparty</option>
+                  <option value="acct_8892">Genevieve Black (•••• 8892)</option>
+                  <option value="acct_1044">Julius Sterling (•••• 1044)</option>
+                  <option value="acct_4938">Vanguard Advisory Trust (•••• 4938)</option>
+                  <option value="custom">Other Recipient...</option>
+                </select>
+              </div>
+
+              <!-- Custom Recipient Field (hidden by default) -->
+              <div class="form-group" id="custom-recipient-container" style="display: none;">
+                <label for="transfer-recipient-custom" class="input-label">Recipient Account / IBAN</label>
+                <input type="text" class="input-field" id="transfer-recipient-custom"
+                  placeholder="e.g. GB29AURA0012903">
+              </div>
+
+              <div class="form-group">
+                <label for="transfer-amount" class="input-label">Transfer Amount (USD)</label>
+                <input type="number" class="input-field mono-tech" id="transfer-amount" placeholder="0.00" min="1"
+                  step="0.01" required>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="transfer-submit-btn" style="margin-top: 8px;">
+                Execute Swift Transfer
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Lower Section: Recent Ledger + Interactive Card -->
+        <div class="dashboard-row-3">
+          <div class="glass-card" id="card-recent-ledger">
+            <div class="card-header">
+              <div>
+                <span class="label-caps">Recent Settlements</span>
+                <h3 class="title-md">Transaction Ledger</h3>
+              </div>
+              <button class="btn btn-secondary btn-sm" id="overview-go-ledger-btn">View All Ledger</button>
+            </div>
+
+            <div class="list-container" id="overview-ledger-list" style="margin-top: var(--space-md);">
+              <!-- Rendered dynamically in app.js -->
+            </div>
+          </div>
+
+          <div class="glass-card" id="card-overview-card-mgr">
+            <div class="card-header">
+              <div>
+                <span class="label-caps">Hardware Token</span>
+                <h3 class="title-md">Premium Card</h3>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: var(--space-lg); margin-top: var(--space-md);">
+              <!-- Glassmorphic Card Preview -->
+              <div class="credit-card-preview" id="interactive-credit-card">
+                <div class="card-top">
+                  <div class="card-chip"></div>
+                  <div class="card-network">Aura</div>
+                </div>
+                <div class="card-middle">
+                  <div class="card-number">
+                    <span id="cc-number-masked">•••• •••• •••• 9012</span>
+                    <button class="icon-button" id="cc-reveal-btn"
+                      style="width: 28px; height: 28px; border: none; background: rgba(255,255,255,0.06);"
+                      aria-label="Reveal card details">
+                      <svg style="width: 14px; height: 14px;" viewBox="0 0 24 24">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="card-bottom">
+                  <div class="card-holder">
+                    <div class="holder-label">Card Holder</div>
+                    <div class="holder-name">Alexander Black</div>
+                  </div>
+                  <div class="card-expiry">
+                    <div class="expiry-label">Expires</div>
+                    <div class="expiry-value">08/31</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quick Security controls -->
+              <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <span class="body-sm" style="font-weight: 500;">Lock Card Terminal</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="card-lock-toggle">
+                    <span class="slider"></span>
+                  </label>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <span class="body-sm" style="font-weight: 500;">International Settlements</span>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="card-intl-toggle" checked>
+                    <span class="slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 2: ANALYTICS ================= -->
+      <section class="app-view" id="view-analytics">
+        <div class="glass-card">
+          <div class="card-header">
+            <div>
+              <span class="label-caps">Wealth Analytics Engine</span>
+              <h2 class="headline-lg">Comprehensive Allocation Matrix</h2>
+            </div>
+          </div>
+
+          <div class="stat-cards-grid" style="margin-top: var(--space-lg);">
+            <div class="glass-card" style="background-color: var(--surface-container-low);">
+              <span class="card-title">Compound Growth Rate</span>
+              <h3 class="display-lg mono-tech" style="color: var(--secondary); margin-top: 8px;">+14.2%</h3>
+              <p class="body-sm" style="color: var(--on-surface-variant); margin-top: 4px;">Outperforming benchmark by
+                6.1%</p>
+            </div>
+            <div class="glass-card" style="background-color: var(--surface-container-low);">
+              <span class="card-title">Risk Adjusted Ratio</span>
+              <h3 class="display-lg mono-tech" style="color: var(--primary); margin-top: 8px;">2.84</h3>
+              <p class="body-sm" style="color: var(--on-surface-variant); margin-top: 4px;">Optimized Sharpe
+                distribution</p>
+            </div>
+            <div class="glass-card advisory-alert-card" style="background-color: var(--surface-container-low);">
+              <span class="card-title" style="color: var(--tertiary);">Premium Asset Shield</span>
+              <h3 class="display-lg mono-tech" style="color: var(--tertiary); margin-top: 8px;">99.8%</h3>
+              <p class="body-sm" style="color: var(--on-surface-variant); margin-top: 4px;">Capital protective hedges
+                active</p>
+            </div>
+          </div>
+
+          <!-- Extended interactive chart block -->
+          <div class="chart-container" style="height: 320px; margin-top: var(--space-lg);"
+            id="analytics-large-chart-box">
+            <svg class="chart-svg" id="analytics-large-chart-canvas" viewBox="0 0 1000 320">
+              <!-- Grid lines -->
+              <line x1="0" y1="50" x2="1000" y2="50" stroke="rgba(255,255,255,0.03)" stroke-dasharray="4" />
+              <line x1="0" y1="120" x2="1000" y2="120" stroke="rgba(255,255,255,0.03)" stroke-dasharray="4" />
+              <line x1="0" y1="190" x2="1000" y2="190" stroke="rgba(255,255,255,0.03)" stroke-dasharray="4" />
+              <line x1="0" y1="260" x2="1000" y2="260" stroke="rgba(255,255,255,0.03)" stroke-dasharray="4" />
+              <line x1="0" y1="310" x2="1000" y2="310" stroke="rgba(255,255,255,0.04)" />
+
+              <path id="analytics-chart-primary" d="" fill="none" stroke="var(--secondary)" stroke-width="4" />
+              <path id="analytics-chart-secondary" d="" fill="none" stroke="var(--primary)" stroke-width="3"
+                stroke-dasharray="4" />
+            </svg>
+            <div class="chart-tooltip" id="analytics-chart-tooltip"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 3: CARDS ================= -->
+      <section class="app-view" id="view-cards">
+        <div class="dashboard-row-2">
+          <!-- Physical & Virtual Cards Listing -->
+          <div class="glass-card" style="display: flex; flex-direction: column; gap: var(--space-lg);">
+            <div class="card-header">
+              <div>
+                <span class="label-caps">Secure Instruments</span>
+                <h2 class="headline-lg">Hardware & Virtual Cards</h2>
+              </div>
+            </div>
+
+            <div class="credit-card-preview"
+              style="height: 240px; background: linear-gradient(135deg, #100f0d 0%, #302714 100%); border-color: rgba(255,186,32,0.3);"
+              id="cards-page-visa-black">
+              <div class="card-top">
+                <div class="card-chip" style="background: linear-gradient(135deg, #e5e2e1, #8d90a0);"></div>
+                <div class="card-network" style="color: var(--tertiary)">Elite Infinite</div>
+              </div>
+              <div class="card-middle">
+                <div class="card-number">
+                  <span id="cards-page-cc-number">•••• •••• •••• 9012</span>
+                  <button class="icon-button" id="cards-page-cc-reveal"
+                    style="width: 28px; height: 28px; border: none; background: rgba(255,255,255,0.06);"
+                    aria-label="Reveal card details">
+                    <svg style="width: 14px; height: 14px;" viewBox="0 0 24 24">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="card-bottom">
+                <div class="card-holder">
+                  <div class="holder-label">Private Client</div>
+                  <div class="holder-name">Alexander Black</div>
+                </div>
+                <div class="card-expiry">
+                  <div class="expiry-label">Expires</div>
+                  <div class="expiry-value">08/31</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="credit-card-preview"
+              style="height: 200px; background: linear-gradient(135deg, #0e0e0e 0%, #1c1b1b 100%); opacity: 0.85;"
+              id="cards-page-virtual-intl">
+              <div class="card-top">
+                <div
+                  style="width: 45px; height: 35px; background: rgba(255,255,255,0.06); border-radius: var(--radius-sm); border: 1px dashed rgba(255,255,255,0.15)">
+                </div>
+                <div class="card-network" style="color: var(--primary); font-size: 16px;">Virtual Token</div>
+              </div>
+              <div class="card-middle">
+                <div class="card-number" style="font-size: 18px;">
+                  <span>•••• •••• •••• 4492</span>
+                </div>
+              </div>
+              <div class="card-bottom">
+                <div class="card-holder">
+                  <div class="holder-label">Digital Proxy</div>
+                  <div class="holder-name">Disposable Online Card</div>
+                </div>
+                <div class="card-expiry">
+                  <div class="expiry-label">Expires</div>
+                  <div class="expiry-value">04/28</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive controls -->
+          <div class="glass-card">
+            <div class="card-header">
+              <h3 class="title-md">Card Controls</h3>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: var(--space-lg); margin-top: var(--space-md);">
+              <div class="form-group">
+                <label class="input-label" for="card-spend-limit">Monthly Limit Setting</label>
+                <div style="display: flex; align-items: center; gap: var(--space-md);">
+                  <input type="range" id="card-spend-limit" min="1000" max="150000" step="5000" value="75000"
+                    style="flex: 1; accent-color: var(--primary);">
+                  <span class="mono-tech" id="limit-slider-label"
+                    style="font-weight: 600; width: 90px; text-align: right;">$75,000</span>
+                </div>
+              </div>
+
+              <hr style="border: 0; border-top: 1px solid var(--outline-card);">
+
+              <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <div>
+                    <h4 class="body-sm" style="font-weight: 600;">Lock Device Terminal Payments</h4>
+                    <p class="body-sm" style="color: var(--on-surface-variant);">Disable physics POS transactions</p>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="card-controls-lock">
+                    <span class="slider"></span>
+                  </label>
+                </div>
+
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <div>
+                    <h4 class="body-sm" style="font-weight: 600;">ATM Cash Disbursals</h4>
+                    <p class="body-sm" style="color: var(--on-surface-variant);">Allow ATM cash withdrawals globally</p>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="card-controls-atm" checked>
+                    <span class="slider"></span>
+                  </label>
+                </div>
+
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                  <div>
+                    <h4 class="body-sm" style="font-weight: 600;">E-Commerce Verification</h4>
+                    <p class="body-sm" style="color: var(--on-surface-variant);">Secure web transactions via OTP</p>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="card-controls-web" checked>
+                    <span class="slider"></span>
+                  </label>
+                </div>
+              </div>
+
+              <button class="btn btn-secondary" id="reset-card-configs-btn" style="margin-top: 8px;">
+                Reset Default Profile Security
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 4: LEDGER ================= -->
+      <section class="app-view" id="view-ledger">
+        <div class="glass-card">
+          <div class="card-header">
+            <div>
+              <span class="label-caps">Corporate Ledger</span>
+              <h2 class="headline-lg">Global Financial Settlements</h2>
+            </div>
+          </div>
+
+          <div class="ledger-filters" style="margin-top: var(--space-lg);">
+            <div class="search-bar" style="display: flex; width: 300px;">
+              <input type="text" class="search-input" id="ledger-search-input" placeholder="Filter descriptions...">
+            </div>
+            <select class="input-field" id="ledger-type-select">
+              <option value="all">All Statuses</option>
+              <option value="inflow">Inflows</option>
+              <option value="outflow">Outflows</option>
+            </select>
+            <select class="input-field" id="ledger-sort-select">
+              <option value="date-desc">Newest First</option>
+              <option value="date-asc">Oldest First</option>
+              <option value="amount-desc">Largest Amount</option>
+            </select>
+          </div>
+
+          <div class="list-container" style="margin-top: var(--space-md);">
+            <div class="list-row list-header">
+              <span class="label-caps">Details / Counterparty</span>
+              <span class="label-caps">Type</span>
+              <span class="label-caps">Settlement Reference</span>
+              <span class="label-caps" style="text-align: right;">Valuation (USD)</span>
+            </div>
+            <div id="ledger-list-elements">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 5: ADVISORY ================= -->
+      <section class="app-view" id="view-advisory">
+        <div class="dashboard-row-2">
+          <!-- Advisory Alert panel -->
+          <div class="glass-card advisory-alert-card"
+            style="display: flex; flex-direction: column; gap: var(--space-lg);">
+            <div class="card-header">
+              <div>
+                <span class="label-caps" style="color: var(--tertiary);">Sovereign Alert</span>
+                <h2 class="headline-lg" style="color: var(--tertiary);">Gold Standard Advisory</h2>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+              <p class="body-lg" style="color: var(--on-surface);">
+                Your primary wealth manager has flagged market deviations in the Swiss Bond sector. It is recommended to
+                rebalance your portfolio margins by transferring 10% of holdings into spot bullion or liquid reserves.
+              </p>
+
+              <div class="glass-card"
+                style="background-color: rgba(255, 186, 32, 0.04); border-color: rgba(255, 186, 32, 0.2); margin-top: var(--space-sm);">
+                <h4 class="body-sm" style="font-weight: 600; color: var(--tertiary);">Current Private Banking Advisor
+                </h4>
+                <p class="body-lg" style="margin-top: 4px; font-weight: 500;">Helmut Vance, CFA</p>
+                <p class="body-sm" style="color: var(--on-surface-variant); margin-top: 2px;">Vance & Sterling Partners,
+                  Zurich</p>
+              </div>
+            </div>
+
+            <button class="btn btn-tertiary" id="advisory-consult-btn">
+              Initiate Secure Advisory Call
+            </button>
+          </div>
+
+          <!-- Schedule Booking Advisor -->
+          <div class="glass-card">
+            <div class="card-header">
+              <h3 class="title-md">Schedule Strategic Review</h3>
+            </div>
+
+            <form id="advisory-booking-form"
+              style="display: flex; flex-direction: column; gap: var(--space-md); margin-top: var(--space-md);"
+              onsubmit="return false;">
+              <div class="form-group">
+                <label for="booking-type" class="input-label">Meeting Modality</label>
+                <select class="input-field" id="booking-type" required>
+                  <option value="secure-voice">End-to-End Encrypted Voice</option>
+                  <option value="video-conf">Secure Room Video Conference</option>
+                  <option value="zurich-office">In-person (Zurich Office)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-date" class="input-label">Preferred Date</label>
+                <input type="date" class="input-field" id="booking-date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-time" class="input-label">Preferred Time Window (CEST)</label>
+                <select class="input-field" id="booking-time" required>
+                  <option value="morning">Morning (09:00 - 12:00)</option>
+                  <option value="afternoon">Afternoon (13:00 - 17:00)</option>
+                  <option value="eve">Late Session (18:00 - 20:00)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-notes" class="input-label">Security Focus Topics (Optional)</label>
+                <textarea class="input-field" id="booking-notes" rows="3"
+                  placeholder="e.g. Asset allocation, capital protection strategy..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="booking-submit-btn">
+                Confirm Booking Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ================= LEVEL 2 LAYER: DYNAMIC MODALS ================= -->
+  <!-- Swift Transfer Confirmation Modal -->
+  <div class="modal-overlay" id="transfer-confirm-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="title-md" id="modal-heading-text">Authorize Settlement</h3>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <svg viewBox="0 0 24 24">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+        <p class="body-lg" style="color: var(--on-surface-variant);" id="modal-body-description">
+          Please confirm the following SWIFT transaction. This action will permanently settle assets from your liquid
+          account.
+        </p>
+
+        <div
+          style="background-color: var(--surface-container-lowest); border: 1px solid var(--outline-card); padding: 16px; border-radius: var(--radius-std); display: flex; flex-direction: column; gap: 12px;">
+          <div style="display: flex; justify-content: space-between;">
+            <span class="body-sm" style="color: var(--on-surface-variant);">Recipient account:</span>
+            <span class="body-sm mono-tech" style="font-weight: 600;" id="modal-field-recipient">Julius Sterling (••••
+              1044)</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span class="body-sm" style="color: var(--on-surface-variant);">Settlement rail:</span>
+            <span class="body-sm" style="font-weight: 600;">SWIFT Express</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span class="body-sm" style="color: var(--on-surface-variant);">Total valuation:</span>
+            <span class="body-sm mono-tech" style="font-weight: 700; color: var(--secondary);"
+              id="modal-field-amount">$10,000.00</span>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: var(--space-md); justify-content: flex-end;">
+          <button class="btn btn-secondary" id="modal-cancel-btn">Cancel</button>
+          <button class="btn btn-primary" id="modal-confirm-btn">Confirm Transaction</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Toast Alerts container -->
+  <div class="toast-notification" id="app-toast-alert">
+    <!-- Icon injected via JS -->
+    <div id="toast-icon-box"></div>
+    <span id="toast-message-lbl">Request processed successfully.</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
